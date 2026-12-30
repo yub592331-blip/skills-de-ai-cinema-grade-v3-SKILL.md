@@ -1,0 +1,13 @@
+{
+  "name": "de-ai-cinema-grade-market",
+  "owner": {
+    "name": "yub592331-blip"
+  },
+  "plugins": [
+    {
+      "name": "de-ai-cinema-grade-v3",
+      "source": "./skills/de-ai-cinema-grade-v3",
+      "description": "Diagnose AI artifacts, apply restrained optical precision and luxury commercial portrait skin realism."
+    }
+  ]
+}
