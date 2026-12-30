@@ -1,0 +1,1 @@
+# skills-de-ai-cinema-grade-v3-SKILL.md
