@@ -1,0 +1,40 @@
+{
+  "version": "v3",
+  "default_pack": "2.1_crisp_commercial",
+  "global_guardrails": {
+    "hard_locks": ["faces", "hands", "typography", "logos", "bevels", "layout"],
+    "skin_defaults": {
+      "remove": ["temporary_blemishes", "redness", "flyaways"],
+      "keep": ["natural_pores", "fine_lines", "freckles", "neck_creases", "hand_texture"],
+      "highlight_style": "velvet_to_satin",
+      "cross_zone_unify": ["face", "ears", "neck", "collarbone", "hands"]
+    },
+    "forbidden_terms": [
+      "global_oversharpening",
+      "edge_halos",
+      "waxy_skin",
+      "plastic_hdr_gloss",
+      "muddy_blacks"
+    ]
+  },
+  "packs": {
+    "2.1_crisp_commercial": {
+      "name": "通透商业大片",
+      "lighting": "morning side-backlight with subtle rim separation",
+      "lens_feel": "85mm-120mm compression, gentle focal falloff",
+      "grain": "fine organic 35mm film grain"
+    },
+    "2.2_warm_golden_frame": {
+      "name": "暖金电影静帧",
+      "lighting": "golden hour lift with subtle highlight halation",
+      "lens_feel": "35mm-50mm narrative framing",
+      "grain": "warm organic film grain"
+    },
+    "2.3_airy_candid": {
+      "name": "空气感生活实拍",
+      "lighting": "soft overcast daylight, lifted shadows",
+      "lens_feel": "35mm-50mm natural depth",
+      "grain": "subtle natural grain"
+    }
+  }
+}
